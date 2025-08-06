@@ -1,0 +1,96 @@
+✅ GENERAL QUESTIONS
+What is full stack development?
+
+What technologies have you worked with on both frontend and backend?
+
+How do you manage state in a full stack application?
+
+What is REST API? How is it different from GraphQL?
+
+How do you ensure security in a full stack application?
+
+What is the role of version control (e.g., Git) in full stack development?
+
+✅ FRONTEND (HTML/CSS/JavaScript/React)
+What is the virtual DOM and how does React use it?
+
+Explain the difference between props and state in React.
+
+What are React Hooks? Name a few and their purpose.
+
+What is the difference between class-based and functional components in React?
+
+How does the React lifecycle work?
+
+What is the use of useEffect() and how does it differ from componentDidMount?
+
+What is responsive design? How do you achieve it?
+
+Difference between var, let, and const.
+
+What is the use of promises and async/await?
+
+What is the role of webpack or build tools in frontend?
+
+✅ BACKEND (Node.js/Express/MongoDB/MySQL)
+What is middleware in Express.js?
+
+Explain the architecture of a Node.js application.
+
+What is the event loop in Node.js?
+
+How does Express handle routing?
+
+How do you connect a Node.js app to MongoDB or MySQL?
+
+What is the difference between SQL and NoSQL databases?
+
+How do you handle authentication (e.g., JWT, sessions)?
+
+What are common HTTP status codes and what do they mean?
+
+How do you handle errors in a Node.js app?
+
+How do you optimize the performance of a backend application?
+
+✅ DATABASES
+What are indexes in a database?
+
+What is normalization and denormalization?
+
+What is the difference between primary key and foreign key?
+
+What are ACID properties?
+
+How do you prevent SQL injection?
+
+✅ API & INTEGRATION
+How do you consume a REST API from React?
+
+What is CORS and how do you handle it?
+
+What tools do you use to test APIs? (Postman, Swagger, etc.)
+
+How do you implement file uploads in full stack apps?
+
+How do you secure API endpoints?
+
+✅ DEPLOYMENT / DEVOPS
+How do you deploy a full stack app? (Explain Heroku, Vercel, Netlify, etc.)
+
+What is CI/CD?
+
+What are environment variables and why are they used?
+
+How do you manage logs and errors in production?
+
+✅ SCENARIO-BASED QUESTIONS
+Explain how you would build a login system.
+
+How would you improve the performance of a slow web application?
+
+How do you handle form validations in frontend and backend?
+
+How would you structure a MERN stack project?
+
+What steps do you take to ensure data consistency in a distributed system?
